@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-Brief overview explaining the project's purpose, target audience, and key value propositions.
+Brief overview explaining the project's purpose, target audience, and key value propositions. This project is developed by Rama
 
 ## Problem Statement
 
